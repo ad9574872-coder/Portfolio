@@ -1,4 +1,5 @@
 import { PropsWithChildren } from "react";
+import SocialIcons from "./SocialIcons";
 import "./styles/Landing.css";
 
 const Landing = ({ children }: PropsWithChildren) => {
@@ -9,24 +10,21 @@ const Landing = ({ children }: PropsWithChildren) => {
           <div className="landing-intro">
             <h2>Hello! I'm</h2>
             <h1>
-              MONCY
+              AYUSH
               <br />
-              <span>YOHANNAN</span>
+              <span>DUTTA</span>
             </h1>
           </div>
           <div className="landing-info">
-            <h3>A Creative</h3>
-            <h2 className="landing-info-h2">
-              <div className="landing-h2-1">Designer</div>
-              <div className="landing-h2-2">Developer</div>
+            <h3>CS &amp; IT Student</h3>
+            <h2 className="landing-info-h2 landing-h2-outline">
+              DEVELOPER
             </h2>
-            <h2>
-              <div className="landing-h2-info">Developer</div>
-              <div className="landing-h2-info-1">Designer</div>
-            </h2>
+            <h2>ENGINEER</h2>
           </div>
         </div>
         {children}
+        <SocialIcons />
       </div>
     </>
   );

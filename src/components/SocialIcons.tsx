@@ -3,9 +3,9 @@ import {
   FaInstagram,
   FaLinkedinIn,
   FaXTwitter,
+  FaArrowDown,
 } from "react-icons/fa6";
 import "./styles/SocialIcons.css";
-import { TbNotes } from "react-icons/tb";
 import { useEffect } from "react";
 import HoverLinks from "./HoverLinks";
 
@@ -80,10 +80,10 @@ const SocialIcons = () => {
           </a>
         </span>
       </div>
-      <a className="resume-button" href="#">
+      <a className="resume-button" href="#contact">
         <HoverLinks text="RESUME" />
         <span>
-          <TbNotes />
+          <FaArrowDown />
         </span>
       </a>
     </div>

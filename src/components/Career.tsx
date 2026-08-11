@@ -5,8 +5,8 @@ const Career = () => {
     <div className="career-section section-container">
       <div className="career-container">
         <h2>
-          My career <span>&</span>
-          <br /> experience
+          Education <span>&amp;</span>
+          <br /> credentials
         </h2>
         <div className="career-info">
           <div className="career-timeline">
@@ -15,43 +15,49 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>B.Tech, Computer Science &amp; Information Technology</h4>
+                <h5>SOA University, Bhubaneswar</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>2024-2028</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Building a strong foundation in software development, data analysis, cloud databases, and scalable web applications.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>12th CBSE - PCM</h4>
+                <h5>Valley View School, Jamshedpur, Jharkhand</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>2024</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Completed Senior Secondary Education in Physics, Chemistry, and Mathematics.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>10th CBSE</h4>
+                <h5>Valley View School, Jamshedpur, Jharkhand</h5>
               </div>
-              <h3>NOW</h3>
+              <h3>2020</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Completed Secondary Education with strong academic performance in science and mathematics.
+            </p>
+          </div>
+          <div className="career-info-box">
+            <div className="career-info-in">
+              <div className="career-role">
+                <h4>Getting Started with Artificial Intelligence</h4>
+                <h5>IBM SkillsBuild</h5>
+              </div>
+              <h3>Mar 2026</h3>
+            </div>
+            <p>
+              Understood AI fundamentals, real-world applications, and how intelligent systems shape the future of technology.
             </p>
           </div>
         </div>

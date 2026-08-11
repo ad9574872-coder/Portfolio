@@ -40,7 +40,6 @@ const Work = () => {
     ease: "none",
   });
 
-  // Clean up (optional, good practice)
   return () => {
     timeline.kill();
     ScrollTrigger.getById("work")?.kill();
@@ -53,23 +52,62 @@ const Work = () => {
           My <span>Work</span>
         </h2>
         <div className="work-flex">
-          {[...Array(6)].map((_value, index) => (
-            <div className="work-box" key={index}>
-              <div className="work-info">
-                <div className="work-title">
-                  <h3>0{index + 1}</h3>
-
-                  <div>
-                    <h4>Project Name</h4>
-                    <p>Category</p>
-                  </div>
+          <div className="work-box">
+            <div className="work-info">
+              <div className="work-title">
+                <h3>01</h3>
+                <div>
+                  <h4>NIRMAN 5.0</h4>
+                  <p>Robo Race Competition</p>
                 </div>
-                <h4>Tools and features</h4>
-                <p>Javascript, TypeScript, React, Threejs</p>
               </div>
-              <WorkImage image="/images/placeholder.webp" alt="" />
+              <h4>Silicon University Tech Fest</h4>
+              <p>Applied robotics engineering, real-time problem solving, teamwork, and performance optimization under pressure.</p>
             </div>
-          ))}
+            <WorkImage image="/images/nirman.jpg" alt="NIRMAN 5.0 Robo Race - Ayush Dutta" />
+          </div>
+          <div className="work-box">
+            <div className="work-info">
+              <div className="work-title">
+                <h3>02</h3>
+                <div>
+                  <h4>3D Portfolio App</h4>
+                  <p>Web Development</p>
+                </div>
+              </div>
+              <h4>Interactive 3D Web Application</h4>
+              <p>Engineered interactive 3D WebGL scenes using React, Three.js, GSAP, and modern UI design practices.</p>
+            </div>
+            <WorkImage image="/images/3d-app.png" alt="Interactive 3D Web Application" />
+          </div>
+          <div className="work-box">
+            <div className="work-info">
+              <div className="work-title">
+                <h3>03</h3>
+                <div>
+                  <h4>Tata Motors</h4>
+                  <p>Industrial Internship</p>
+                </div>
+              </div>
+              <h4>Automotive & Industrial Systems</h4>
+              <p>Gained hands-on technical exposure to industrial automation, vehicle systems engineering, quality standards, and digital operational workflows.</p>
+            </div>
+            <WorkImage image="/images/tata_motors.png" alt="Tata Motors Internship" />
+          </div>
+          <div className="work-box">
+            <div className="work-info">
+              <div className="work-title">
+                <h3>04</h3>
+                <div>
+                  <h4>Smart India Hackathon</h4>
+                  <p>National Hackathon</p>
+                </div>
+              </div>
+              <h4>Innovation & Problem Solving</h4>
+              <p>Participated in national-level SIH hackathon developing software-driven solutions for real-world industry and governance problem statements under tight deadlines.</p>
+            </div>
+            <WorkImage image="/images/sih.png" alt="Smart India Hackathon" />
+          </div>
         </div>
       </div>
     </div>

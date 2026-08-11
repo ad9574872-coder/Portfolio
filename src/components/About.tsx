@@ -6,9 +6,7 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+          I&apos;m Ayush Dutta, a motivated and detail-oriented B.Tech Computer Science &amp; Information Technology student at SOA University, Bhubaneswar. I have a strong foundation in software development, data analysis, and problem-solving, with a passion for leveraging technology to build scalable web applications, data-driven solutions, and collaborative robotics projects.
         </p>
       </div>
     </div>
@@ -16,3 +14,4 @@ const About = () => {
 };
 
 export default About;
+

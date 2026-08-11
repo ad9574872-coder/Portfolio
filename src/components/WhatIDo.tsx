@@ -87,24 +87,22 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
 
             <div className="what-content-in">
-              <h3>DEVELOP</h3>
-              <h4>Description</h4>
+              <h3>BUILD &amp; DEVELOP</h3>
+              <h4>Web &amp; Software Development</h4>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
-                quia aliquid laboriosam ducimus sit molestiae.
+                I build responsive web applications, backend services, and software solutions using modern frameworks and languages.
               </p>
-              <h5>Skillset & tools</h5>
+              <h5>Skillset &amp; tools</h5>
               <div className="what-content-flex">
+                <div className="what-tags">Python</div>
+                <div className="what-tags">Java</div>
+                <div className="what-tags">C++</div>
                 <div className="what-tags">JavaScript</div>
-                <div className="what-tags">TypeScript</div>
-                <div className="what-tags">Three.js</div>
+                <div className="what-tags">SQL</div>
                 <div className="what-tags">React</div>
-                <div className="what-tags">Css</div>
                 <div className="what-tags">Node.js</div>
-                <div className="what-tags">Next.js</div>
-                <div className="what-tags">Express.js</div>
-                <div className="what-tags">PHP</div>
-                <div className="what-tags">MySql</div>
+                <div className="what-tags">RESTful APIs</div>
+                <div className="what-tags">HTML/CSS</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -128,22 +126,23 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>DESIGN</h3>
-              <h4>Description</h4>
+              <h3>ANALYZE &amp; INNOVATE</h3>
+              <h4>Data, Cloud &amp; Robotics</h4>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
-                quia aliquid laboriosam ducimus sit molestiae
+                I leverage data analytics, cloud databases, risk analytics, and hardware tools like Raspberry Pi and Arduino for robotics.
               </p>
-              <h5>Skillset & tools</h5>
+              <h5>Skillset &amp; tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Blender</div>
-                <div className="what-tags">Zbrush</div>
-                <div className="what-tags">UI Design</div>
-                <div className="what-tags">Motion</div>
-                <div className="what-tags">Rigging</div>
-                <div className="what-tags">3D Animation</div>
-                <div className="what-tags">Character Design</div>
-                <div className="what-tags">Modelling</div>
+                <div className="what-tags">Data Warehousing</div>
+                <div className="what-tags">Cloud (AWS/GCP)</div>
+                <div className="what-tags">Risk Analytics</div>
+                <div className="what-tags">Power BI</div>
+                <div className="what-tags">Excel</div>
+                <div className="what-tags">Git/GitHub</div>
+                <div className="what-tags">VS Code</div>
+                <div className="what-tags">Figma</div>
+                <div className="what-tags">Raspberry Pi</div>
+                <div className="what-tags">Arduino</div>
               </div>
               <div className="what-arrow"></div>
             </div>
