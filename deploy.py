@@ -6,8 +6,8 @@ import sys
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-USERNAME = 'AyushDutta'
-API_TOKEN = 'd3171d09779db1d0d4e88e78752598b673d7c613'
+USERNAME = 'Ayushdutta123'
+API_TOKEN = '0b4d0ca16f261259d2972741be468cd13dde0696'
 DOMAIN = f'{USERNAME.lower()}.pythonanywhere.com'
 API_BASE = f'https://www.pythonanywhere.com/api/v0/user/{USERNAME}/'
 HEADERS = {'Authorization': f'Token {API_TOKEN}'}
@@ -23,7 +23,8 @@ def zip_project(zip_filename):
                 if file.endswith('.pyc') or file == 'db.sqlite3' or file == zip_filename:
                     continue
                 file_path = os.path.join(root, file)
-                zipf.write(file_path, os.path.relpath(file_path, '.'))
+                arcname = os.path.relpath(file_path, '.').replace('\\', '/')
+                zipf.write(file_path, arcname)
     print("✅ Zipped successfully.")
 
 def upload_file(zip_filename, remote_path):
@@ -37,14 +38,20 @@ def upload_file(zip_filename, remote_path):
         print(f"❌ Upload failed: {response.text}")
         exit(1)
 
-def run_console_command(command, wait=5):
+def run_console_command(command, wait=30):
     print(f"⚙️  Running command on server: {command}")
     response = requests.post(f"{API_BASE}consoles/", headers=HEADERS, data={'executable': 'bash'})
     if response.status_code != 201:
         print(f"❌ Console error: {response.text}")
         return
     console_id = response.json()['id']
+    
+    # Wait for console to fully initialize
+    time.sleep(15)
+    
     requests.post(f"{API_BASE}consoles/{console_id}/send_input/", headers=HEADERS, data={'input': f"{command}\n"})
+    
+    # Wait for execution
     time.sleep(wait)
     requests.delete(f"{API_BASE}consoles/{console_id}/", headers=HEADERS)
 
@@ -98,10 +105,10 @@ if __name__ == "__main__":
         
         # Unzip and install dependencies (django, pillow)
         extract_cmd = f"mkdir -p {remote_dir} && unzip -o {remote_zip_path} -d {remote_dir} && rm {remote_zip_path}"
-        run_console_command(extract_cmd, wait=8)
+        run_console_command(extract_cmd, wait=15)
         
         install_cmd = "pip3.10 install --user django pillow"
-        run_console_command(install_cmd, wait=15)
+        run_console_command(install_cmd, wait=120)
         
         setup_webapp()
         reload_webapp()

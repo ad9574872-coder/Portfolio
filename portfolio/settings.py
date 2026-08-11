@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-ysr(%44^qufx@e5tt+t95y4f416#0azmc#&sh!x8fj#a5(g7ly
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ["ayushdutta.pythonanywhere.com"]
+ALLOWED_HOSTS = ["ayushdutta123.pythonanywhere.com", "127.0.0.1", "localhost"]
 
 
 # Application definition
@@ -54,7 +54,7 @@ ROOT_URLCONF = 'portfolio.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': ['templates'],
+        'DIRS': [BASE_DIR / 'templates'],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
