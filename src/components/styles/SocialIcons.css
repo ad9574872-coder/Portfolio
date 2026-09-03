@@ -39,6 +39,8 @@
   top: var(--siTop, 50%);
   transform: translate(-50%, -50%);
   display: flex;
+  z-index: 1000;
+  cursor: pointer;
   font-size: 23px;
   will-change: left, top;
   transition: transform 0.3s ease-out;

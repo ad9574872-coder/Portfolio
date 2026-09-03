@@ -197,6 +197,13 @@
   font-weight: 700;
   font-size: 14px;
   letter-spacing: 0.2px;
+  display: flex;
+  align-items: center;
+}
+.loader-title img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
 }
 @keyframes blink {
   0% {

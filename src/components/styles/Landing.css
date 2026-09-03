@@ -159,7 +159,7 @@
 .landing-intro {
   position: absolute;
   z-index: 9;
-  top: 12%;
+  top: max(90px, 12%);
   left: 0;
 }
 .landing-intro h2 {
